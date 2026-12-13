@@ -65,19 +65,19 @@ body {
   }
 
   #tide-output {
-    left: 395px;
+    left: 400px;
   }
 
   #tide-output.single {
-    left: 410px;
+    left: 415px;
   }
 
   #mana-output {
-    left: 695px;
+    left: 700px;
   }
 
   #mana-output.single {
-    left: 705px;
+    left: 715px;
   }
 
 }

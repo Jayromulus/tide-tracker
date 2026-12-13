@@ -28,28 +28,31 @@ function render() {
     }
 }
 
-//! look for a way to make it so the functions swap buttons when the
-//! page orientation flips from landscape to portrait, to make it less
-//! awkward to remember which side adds.
+function subOne(e, list, key) {
+  e.preventDefault();
+  lib[list[key]][0] > 0 ? lib[list[key]][0]-- : null;
+  render()
+}
+
+function addOne(e, list, key) {
+  e.preventDefault();
+  console.log(list[key])
+  lib[list[key]][0]++;
+  render()
+}
+
 for (index in controls) {
   (window.screen.width < 600)
   const key = Math.floor(index / 2);
   const list = Object.keys(lib);
   if (index % 2 == 1) {
-  // if (index % 2 == window.screen.width < 600 ? 0 : 1) {
-    controls[index].addEventListener('mousedown', e => {
-      e.preventDefault();
-      lib[list[key]][0] > 0 ? lib[list[key]][0]-- : null;
-      render()
-    })
+    controls[index].removeEventListener('mousedown', e => subOne(e, list, key))
+    controls[index].addEventListener('mousedown', e => subOne(e, list, key))
   } else {
-    controls[index].addEventListener('mousedown', e => {
-      e.preventDefault();
-      console.log(list[key])
-      lib[list[key]][0]++;
-      render()
-    })
+    controls[index].removeEventListener('mousedown', e => addOne(e, list, key))
+    controls[index].addEventListener('mousedown', e => addOne(e, list, key))
   }
 }
 
-window.onload = () => render();
+window.onload = render;
+screen.orientation.addEventListener('change', render);

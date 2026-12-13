@@ -4,8 +4,6 @@
 body {
   background-color: #3f4272;
   color: #ffffff;
-  /* color: #cfd6cd; */
-  /* font-size: 3.5em; */
   text-align: center;
   margin: 0;
   padding: 0;
@@ -24,7 +22,7 @@ body {
   line-height: 3em;
   position:absolute;
   z-index: -1;
-  left: 175px; /* 190 on single digit */
+  left: 175px;
 }
 
 .output.single {
@@ -59,7 +57,7 @@ body {
   }
 
   #storm-output {
-    left: 100px; /* 120 on single digit */
+    left: 100px;
   }
 
   #storm-output.single {
@@ -67,19 +65,19 @@ body {
   }
 
   #tide-output {
-    left: 400px;
+    left: 395px;
   }
 
   #tide-output.single {
-    left: 415px;
+    left: 410px;
   }
 
   #mana-output {
-    left: 700px;
+    left: 695px;
   }
 
   #mana-output.single {
-    left: 715px;
+    left: 705px;
   }
 
 }

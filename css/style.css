@@ -1,0 +1,85 @@
+@import url('./background.css');
+@import url('./buttons.css');
+
+body {
+  background-color: #3f4272;
+  color: #ffffff;
+  /* color: #cfd6cd; */
+  /* font-size: 3.5em; */
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.container {
+  height: 33.3%;
+  align-content: center;
+}
+
+.output {
+  font-size: 3.5em;
+  line-height: 3em;
+  position:absolute;
+  z-index: -1;
+  left: 175px; /* 190 on single digit */
+}
+
+.output.single {
+  left: 190px;
+}
+
+#storm-output {
+  top: 50px;
+}
+
+#tide-output {
+  top: 350px;
+}
+
+#mana-output {
+  top: 650px;
+}
+
+@media screen and (min-width: 600px) {
+  .container {
+    display: inline-block;
+    
+    width: 33%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+  }
+
+  #storm-output, #tide-output, #mana-output {
+    top: 118px;
+  }
+
+  #storm-output {
+    left: 100px; /* 120 on single digit */
+  }
+
+  #storm-output.single {
+    left: 115px;
+  }
+
+  #tide-output {
+    left: 400px;
+  }
+
+  #tide-output.single {
+    left: 415px;
+  }
+
+  #mana-output {
+    left: 700px;
+  }
+
+  #mana-output.single {
+    left: 715px;
+  }
+
+}

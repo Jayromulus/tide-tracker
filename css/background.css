@@ -1,0 +1,15 @@
+#storm-count {
+  background-image: url('../images/mind-s-desire.png');
+  background-size: cover;
+}
+
+#tide-count {
+  background-image: url('../images/high-tide.png');
+  background-position: right;
+  background-size: cover;
+}
+
+#floating-mana {
+  background-image: url('../images/island.png');
+  background-size: cover;
+}

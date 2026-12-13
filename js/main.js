@@ -1,3 +1,5 @@
+const body = document.getElementsByTagName('body')[0];
+
 const addStorm = document.getElementById('add-storm');
 const subStorm = document.getElementById('sub-storm');
 const addTide = document.getElementById('add-tide');
@@ -18,6 +20,17 @@ const lib = {
 const controls = [addStorm, subStorm, addTide, subTide, addMana, subMana];
 
 function render() {
+  const isPortrait = window.screen.orientation.type == 'portrait-primary' || window.screen.orientation.type == 'portrait-secondary';
+  const isLandscape = window.screen.orientation.type == 'landscape-primary' || window.screen.orientation.type == 'landscape-secondary';
+
+  if (body.classList.contains('column') && isLandscape) {
+    body.classList.remove('column');
+    body.classList.add('row');
+  } else if (body.classList.contains('row') && isPortrait) {
+    body.classList.remove('row');
+    body.classList.add('column');
+  }
+
   for (info in lib)
     if (lib[info][0] > 9) {
       lib[info][1].classList.contains('single') ? lib[info][1].classList.remove('single') : null;
